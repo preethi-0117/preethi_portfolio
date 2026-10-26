@@ -6,7 +6,7 @@ export const portfolioData = {
     title: "Frontend Developer & React Specialist",
     subtitles: [
       "React.js & Redux Developer",
-      "Frontend Engineer (1.6+ YOE)",
+      "Frontend Engineer (1.8+ YOE)",
       "Full-Stack Web Developer",
       "Python, Flask & MySQL Specialist"
     ],
@@ -16,11 +16,11 @@ export const portfolioData = {
     displayEmail: "preethipriti01@gmail.com", // professional alias, easy to change
     phone: "+91 6381282640", // placeholder
     linkedin: "https://www.linkedin.com/in/preethi-jp/",
-    github: "https://github.com/preethi-jp", // standard professional url
-    experienceYears: "1.6+",
+    github: "https://github.com/preethi-0117", // standard professional url
+    experienceYears: "1.8+",
     projectsCompleted: "8+",
     skillsCount: "16+",
-    summary: `Frontend Developer with 1.6+ years of professional experience engineering responsive, high-performance web applications using React.js, JavaScript, Redux, and modern CSS/SCSS. Adept at building end-to-end full-stack solutions with Python, Flask, Node.js, and MySQL. Proven track record delivering complex business modules including inventory systems, barcode generators, loan processing engines, and payroll tracking with clean architecture and seamless API integration.`
+    summary: `Frontend Developer with 1.8+ years of professional experience engineering responsive, high-performance web applications using React.js, JavaScript, Redux, and modern CSS/SCSS. Adept at building end-to-end full-stack solutions with Python, Flask, Node.js, and MySQL. Proven track record delivering complex business modules including inventory systems, barcode generators, loan processing engines, and payroll tracking with clean architecture and seamless API integration.`
   },
 
   rolesTargeted: [
@@ -334,7 +334,7 @@ ORDER BY total_requested_capital DESC;`
       title: "Full Stack Web Development Certification",
       organization: "Professional Web Development Institute",
       badge: "Certified",
-      skillsCovered: ["React.js", "Node.js", "Python / Flask", "MySQL", "JavaScript", "REST APIs"],
+      skillsCovered: ["React.js", "Python / Flask", "MySQL", "JavaScript", "REST APIs", "Git"],
       description: "Comprehensive hands-on training spanning front-end design, back-end API construction, relational database normalization, and full-stack project deployment."
     }
   ]

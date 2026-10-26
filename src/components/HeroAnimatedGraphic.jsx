@@ -37,7 +37,7 @@ export const HeroAnimatedGraphic = () => {
         <div className="pl-4"><span className="text-purple-400">return</span> (</div>
         <div className="pl-8 text-primary-400">&lt;<span className="text-blue-300">Portfolio</span></div>
         <div className="pl-12 text-slate-300">developer=<span className="text-emerald-300">"Preethi JP"</span></div>
-        <div className="pl-12 text-slate-300">experience=<span className="text-emerald-300">"1.6+ Years"</span></div>
+        <div className="pl-12 text-slate-300">experience=<span className="text-emerald-300">"1.8+ Years"</span></div>
         <div className="pl-12 text-slate-300">quality=<span className="text-yellow-300">&#123;100&#125;</span></div>
         <div className="pl-12 text-slate-300">fastTurnaround=<span className="text-purple-400">&#123;true&#125;</span></div>
         <div className="pl-8 text-primary-400">/&gt;</div>
@@ -146,7 +146,7 @@ export const HeroAnimatedGraphic = () => {
         </div>
         <div>
           <span className="text-[10px] font-mono text-slate-400 block leading-tight">Production</span>
-          <span className="text-xs font-bold text-white font-mono">1.6+ Yrs</span>
+          <span className="text-xs font-bold text-white font-mono">1.8+ Yrs</span>
         </div>
       </motion.div>
 

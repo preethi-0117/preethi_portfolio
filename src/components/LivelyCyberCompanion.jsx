@@ -9,7 +9,7 @@ export const LivelyCyberCompanion = () => {
 
   const companionMessages = [
     { text: "⚡ React 18 & Redux Toolkit Specialist!", tag: "Frontend" },
-    { text: "🚀 1.6+ YOE in production ERP & fintech systems!", tag: "Experience" },
+    { text: "🚀 1.8+ YOE in production ERP & fintech systems!", tag: "Experience" },
     { text: "🗄️ Relational MySQL & Flask REST APIs ready!", tag: "Full-Stack" },
     { text: "🎯 Zero warnings & 100% responsive design!", tag: "Code Quality" },
     { text: "💼 Actively interviewing for React & Dev roles!", tag: "Hire Preethi" },

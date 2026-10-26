@@ -39,7 +39,7 @@ export const BentoGrid = () => {
                   <span>Current Production Experience</span>
                 </span>
                 <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">
-                  1.6+ Years Active
+                  1.8+ Years Active
                 </span>
               </div>
 
